@@ -1,0 +1,24 @@
+O-MIX: Language-Grounded Multimodal Foundation Model for Multi-Omics Integration
+Copyright 2026 Tencent AI for Life Sciences Lab (The O-MIX Authors)
+
+This software is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This repository incorporates and adapts open-source components from the following
+third-party projects, whose original copyright notices and license terms are
+retained in full in THIRD_PARTY_NOTICES.md and in the corresponding source files:
+
+1. scGPT (MIT License)
+   Copyright (c) 2023 Bo Wang Lab
+   https://github.com/bowang-lab/scGPT
+
+2. performer-pytorch (MIT License)
+   Copyright (c) 2020 Phil Wang (lucidrains)
+   https://github.com/lucidrains/performer-pytorch
+
+3. FastMoE (Apache License 2.0)
+   Copyright (c) 2021-2023 FastMoE Authors
+   https://github.com/laekov/fastmoe
+
+4. DSBN (MIT License, via scGPT)
+   Copyright (c) 2019 Woong-Gi Chang
+   https://github.com/wgchang/DSBN
